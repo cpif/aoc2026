@@ -26,11 +26,6 @@
 				   (equal x number))
 			       this-list)) number))
 
-(defun count-instances2 (number this-list)
-  (length (remove-if-not #'(lambda (x)
-			     (equal x number))
-			 this-list)))
-
 (defun largest-in-list (this-list)
   (cond ((equal 1 (length this-list)) this-list)
 	((< (first this-list) (second this-list))
